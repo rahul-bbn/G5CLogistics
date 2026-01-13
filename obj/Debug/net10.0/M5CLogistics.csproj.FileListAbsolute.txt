@@ -94,4 +94,5 @@ D:\M5CLogistics\obj\Debug\net10.0\refint\M5CLogistics.dll
 D:\M5CLogistics\obj\Debug\net10.0\M5CLogistics.pdb
 D:\M5CLogistics\obj\Debug\net10.0\M5CLogistics.genruntimeconfig.cache
 D:\M5CLogistics\obj\Debug\net10.0\ref\M5CLogistics.dll
-D:\M5CLogistics\obj\Debug\net10.0\compressed\u8fdyxrc9b-{0}-yeklxk56kp-yeklxk56kp.gz
+D:\M5CLogistics\obj\Debug\net10.0\M5CLogistics.sourcelink.json
+D:\M5CLogistics\obj\Debug\net10.0\compressed\u8fdyxrc9b-{0}-admqopjro5-admqopjro5.gz

@@ -1,26 +1,16 @@
-body {
-    font-family: Arial;
-    margin: 0;
-}
-
-header {
-    background: #003366;
+.hero-section {
+    background: linear-gradient(90deg, #003366, #00509e);
     color: white;
-    padding: 10px;
-}
-
-nav a {
-    color: white;
-    margin-right: 15px;
-    text-decoration: none;
-}
-
-main {
-    padding: 20px;
-}
-
-footer {
-    background: #eee;
+    padding: 80px 20px;
     text-align: center;
-    padding: 10px;
+}
+
+.hero-section h1 {
+    font-size: 48px;
+    font-weight: bold;
+}
+
+.hero-section p {
+    font-size: 20px;
+    margin-bottom: 20px;
 }
